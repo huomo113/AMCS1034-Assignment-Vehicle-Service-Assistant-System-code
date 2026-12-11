@@ -1,0 +1,7 @@
+ServiceID,ServiceName,BasePrice,Category,LabourCharge
+SVC-101,Engine Oil & Filter Change,180.0,Engine Maintenance,30.0
+SVC-102,Brake Pad Replacement,250.0,Brake System,40.0
+SVC-103,Wheel Alignment & Balancing,80.0,Tyre & Wheel,20.0
+SVC-104,Air Conditioning Servicing,220.0,AC & Electrical,50.0
+SVC-105,Car Battery Replacement,320.0,AC & Electrical,20.0
+SVC-106,Spark Plug Replacement,140.0,Engine Maintenance,30.0

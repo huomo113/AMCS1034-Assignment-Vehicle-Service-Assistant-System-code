@@ -1,0 +1,5 @@
+VehicleID,RegistrationNumber,VehicleModel,OwnerName,OwnerPhone,OwnerEmail,OwnerAddress
+V0001,WXY1234,Toyota Vios,John Tan,012-3456789,john@example.com,Kuala Lumpur
+V0002,VAA5566,Honda City,Siti Aminah,017-8899001,siti@example.com,Petaling Jaya
+V0003,SYD8899,Proton Saga,Chong Wei,019-2233445,chong@example.com,Subang Jaya
+V0004,PQR4321,Perodua Myvi,Muraly Kumar,011-5566778,muraly@example.com,Shah Alam

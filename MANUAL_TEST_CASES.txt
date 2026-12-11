@@ -1,0 +1,16 @@
+VERSION 7 MANUAL REVIEW
+1. Open the login page; confirm there is no Exit button.
+2. Sign in: sidebar Manage Login opens Manage Login Credentials.
+3. Verify existing vehicles/customers and services are available from CSV,
+   while bookings, maintenance and payments start empty.
+4. Enter 7.5 for a price and leave the field; it shows 7.50. Add services to a
+   booking and verify the subtotal and confirmation use two decimal places.
+5. Create a booking; Module 3 defaults to Pending only. Complete a task and
+   switch to Completed only to see it. Switch back to see pending tasks.
+6. With imported cancelled history, confirm cancelled bookings appear in
+   neither Module 3 view and do not increase Pending services.
+7. Select an unpaid booking in Module 4; click the grey receipt button and
+   check: No Payment Received // No Receipt Generated.
+
+8. On both vehicle/service search pages, select a row and click Update / Delete.
+   Verify the correct page opens with every selected record field populated.

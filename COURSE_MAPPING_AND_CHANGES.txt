@@ -1,0 +1,7 @@
+VERSION 7 IMPLEMENTATION
+Uses the existing standard-library Python/tkinter structure. The task filter
+uses a string flag, a button callback, conditions and loops. Cancellation is
+checked against saved booking status. Price display uses formatted strings.
+Customers/vehicles and services are retained in CSV files; booking-related
+CSV files have headers only. No new libraries or frameworks were introduced.
+All existing Python comments are preserved; Module 4 is unchanged.

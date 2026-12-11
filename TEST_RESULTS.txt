@@ -1,0 +1,46 @@
+PASS: Empty installation opens without sample data
+PASS: Empty dashboard counts zero
+PASS: Empty service category accepts user input
+PASS: User creates first vehicle in CSV
+PASS: User creates first service without seed categories
+PASS: First user booking stored in CSV as BK0001
+PASS: No old booking text file recreated
+PASS: First booking immediately updates pending services
+PASS: Logout and file-based login still work
+PASS: Fresh-data workflow has no callbacks errors
+PASS: Pending view shows new task
+PASS: Completed toggle hides pending task
+PASS: Price entries normalise to two decimals
+PASS: Booking subtotal displays two decimals
+PASS: Exact unpaid receipt message
+PASS: Credential popup keeps full title
+PASS: Completed task leaves Pending view
+PASS: Completed view shows completed task
+PASS: Cancelled booking absent from Completed view
+PASS: Cancelled booking absent from Pending view and choices
+PASS: Cancelled tasks excluded from dashboard
+PASS: Sidebar retains short Manage Login label
+PASS: Login has no Exit button
+PASS: Version 7 login title
+PASS: No callback exceptions after toggles
+
+25 checks passed.
+
+SEARCH SHORTCUT CHECKS
+PASS: Both shortcuts initially disabled
+PASS: Vehicle shortcut fits 1120x760
+PASS: Vehicle selection enables shortcut 1120x760
+PASS: Vehicle opens correct form 1120x760
+PASS: Service shortcut fits 1120x760
+PASS: Service opens correct form 1120x760
+PASS: Update Delete navigation fits 1120x760
+PASS: Vehicle shortcut fits 1400x900
+PASS: Vehicle selection enables shortcut 1400x900
+PASS: Vehicle opens correct form 1400x900
+PASS: Service shortcut fits 1400x900
+PASS: Service opens correct form 1400x900
+PASS: Update Delete navigation fits 1400x900
+PASS: Refresh disables shortcuts
+PASS: No callback errors
+
+15 checks passed.
